@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Showroom ô tô hiện đại – ưu đãi hấp dẫn, trả góp lãi suất tốt, dịch vụ chuyên nghiệp. Khám phá các mẫu xe và đặt lịch lái thử ngay." />
+    <meta name="keywords" content="ô tô, showroom, xe hơi, trả góp, ưu đãi, Honda, City, Civic, HR-V, BR-V" />
+    <meta name="theme-color" content="#e60012" />
+    <title>AutoShowroom — Website bán ô tô hiện đại</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="canonical" href="./" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__inner" role="status" aria-label="Đang tải">
+        <div class="loader__ring"></div>
+        <div class="loader__brand">AutoShowroom</div>
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Về trang chủ">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__text">AutoShowroom</span>
+        </a>
+
+        <nav class="nav" aria-label="Điều hướng chính">
+          <a class="nav__link is-active" href="#home">Trang chủ</a>
+          <a class="nav__link" href="#cars">Ô tô</a>
+          <a class="nav__link" href="#bikes">Xe máy</a>
+          <a class="nav__link" href="#offers">Khuyến mãi</a>
+          <a class="nav__link" href="#service">Dịch vụ</a>
+          <a class="nav__link" href="#contact">Liên hệ</a>
+        </nav>
+
+        <div class="header__actions">
+          <button class="icon-btn" type="button" id="themeToggle" aria-label="Bật/tắt dark mode" aria-pressed="false">
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+          </button>
+          <button class="icon-btn icon-btn--menu" type="button" id="menuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="drawer__backdrop" data-close-drawer></div>
+      <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="drawer__head">
+          <div class="drawer__title">Menu</div>
+          <button class="icon-btn" type="button" aria-label="Đóng menu" data-close-drawer>
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <nav class="drawer__nav" aria-label="Điều hướng mobile">
+          <a class="drawer__link" href="#home" data-close-drawer>Trang chủ</a>
+          <a class="drawer__link" href="#cars" data-close-drawer>Ô tô</a>
+          <a class="drawer__link" href="#bikes" data-close-drawer>Xe máy</a>
+          <a class="drawer__link" href="#offers" data-close-drawer>Khuyến mãi</a>
+          <a class="drawer__link" href="#service" data-close-drawer>Dịch vụ</a>
+          <a class="drawer__link" href="#contact" data-close-drawer>Liên hệ</a>
+        </nav>
+        <div class="drawer__foot">
+          <button class="btn btn--primary btn--block" type="button" id="themeToggleMobile" aria-label="Bật/tắt dark mode">
+            <i class="bi bi-brightness-high" aria-hidden="true"></i>
+            <span>Đổi giao diện</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="home" aria-label="Banner ưu đãi">
+        <div class="hero__slider" id="heroSlider">
+          <div class="hero__track">
+            <article class="hero__slide is-active" data-slide>
+              <img class="hero__img" src="https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=2200&q=80" alt="Xe hơi cao cấp trong studio" loading="eager" decoding="async" fetchpriority="high" />
+              <div class="hero__overlay"></div>
+              <div class="container hero__content">
+                <div class="hero__kicker">ƯU ĐÃI CỰC CHẤT</div>
+                <h1 class="hero__title">Showroom ô tô hiện đại, chuẩn phong cách cao cấp</h1>
+                <div class="hero__sub">Lãi suất chỉ từ <strong>3.9%</strong> — hỗ trợ hồ sơ nhanh, nhận xe sớm.</div>
+                <div class="hero__cta">
+                  <a class="btn btn--ghost" href="#offers">Xem chi tiết</a>
+                  <a class="btn btn--primary" href="#contact">Mua ngay</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero__slide" data-slide>
+              <img class="hero__img" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=80" alt="Xe thể thao màu đỏ trên đường" loading="lazy" decoding="async" />
+              <div class="hero__overlay"></div>
+              <div class="container hero__content">
+                <div class="hero__kicker">ƯU ĐÃI CỰC CHẤT</div>
+                <h2 class="hero__title">Lăn bánh dễ dàng với gói trả góp linh hoạt</h2>
+                <div class="hero__sub">Quà tặng phụ kiện chính hãng và bảo dưỡng định kỳ.</div>
+                <div class="hero__cta">
+                  <a class="btn btn--ghost" href="#cars">Xem chi tiết</a>
+                  <a class="btn btn--primary" href="#contact">Mua ngay</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero__slide" data-slide>
+              <img class="hero__img" src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=2200&q=80" alt="SUV đen trong bãi đỗ xe" loading="lazy" decoding="async" />
+              <div class="hero__overlay"></div>
+              <div class="container hero__content">
+                <div class="hero__kicker">ƯU ĐÃI CỰC CHẤT</div>
+                <h2 class="hero__title">Trải nghiệm lái thử như tại showroom chuẩn hãng</h2>
+                <div class="hero__sub">Đặt lịch nhanh — tư vấn minh bạch — giao xe đúng hẹn.</div>
+                <div class="hero__cta">
+                  <a class="btn btn--ghost" href="#service">Xem chi tiết</a>
+                  <a class="btn btn--primary" href="#contact">Mua ngay</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button class="slider-btn slider-btn--prev" type="button" aria-label="Banner trước" data-hero-prev>
+            <i class="bi bi-chevron-left" aria-hidden="true"></i>
+          </button>
+          <button class="slider-btn slider-btn--next" type="button" aria-label="Banner tiếp theo" data-hero-next>
+            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+          </button>
+
+          <div class="slider-dots" aria-label="Chọn banner" role="tablist" id="heroDots"></div>
+        </div>
+
+        <div class="hero__meta">
+          <div class="container hero__metaInner">
+            <div class="hero__pill">
+              <i class="bi bi-shield-check" aria-hidden="true"></i>
+              <span>Bảo hành rõ ràng</span>
+            </div>
+            <div class="hero__pill">
+              <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+              <span>Duyệt hồ sơ nhanh</span>
+            </div>
+            <div class="hero__pill">
+              <i class="bi bi-geo-alt" aria-hidden="true"></i>
+              <span>Hệ thống toàn quốc</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="cars" aria-label="Danh sách ô tô">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">Ô TÔ</div>
+              <h2 class="section__title">Danh sách xe</h2>
+              <p class="section__desc">Thiết kế card sang trọng, đổ bóng mượt, tối ưu trải nghiệm trên PC và Mobile.</p>
+            </div>
+            <div class="section__actions">
+              <button class="btn btn--soft" type="button" id="openCompare" aria-label="Mở so sánh">
+                <i class="bi bi-columns-gap" aria-hidden="true"></i>
+                <span>So sánh</span>
+                <span class="badge" id="compareCount">0</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid" id="carGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="promo" id="offers" aria-label="Ưu đãi nổi bật">
+        <div class="container promo__inner">
+          <div class="promo__head">
+            <div class="section__kicker section__kicker--light">KHUYẾN MÃI</div>
+            <h2 class="promo__title">Ưu đãi cực chất cho tháng này</h2>
+            <p class="promo__desc">Gói hỗ trợ tài chính, giảm giá trực tiếp và quà tặng chính hãng dành cho khách hàng đặt cọc sớm.</p>
+          </div>
+
+          <div class="promo__grid">
+            <article class="promo__card">
+              <div class="promo__icon" aria-hidden="true"><i class="bi bi-percent"></i></div>
+              <h3 class="promo__name">Giảm giá</h3>
+              <p class="promo__text">Ưu đãi tiền mặt lên đến <strong>50.000.000đ</strong> tùy phiên bản.</p>
+            </article>
+            <article class="promo__card">
+              <div class="promo__icon" aria-hidden="true"><i class="bi bi-wallet2"></i></div>
+              <h3 class="promo__name">Trả góp</h3>
+              <p class="promo__text">Lãi suất từ <strong>3.9%</strong>, thủ tục đơn giản, duyệt nhanh.</p>
+            </article>
+            <article class="promo__card">
+              <div class="promo__icon" aria-hidden="true"><i class="bi bi-gift"></i></div>
+              <h3 class="promo__name">Quà tặng</h3>
+              <p class="promo__text">Tặng gói phụ kiện, camera hành trình và bảo dưỡng định kỳ.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="featured" aria-label="Xe nổi bật">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">NỔI BẬT</div>
+              <h2 class="section__title">Xe nổi bật</h2>
+              <p class="section__desc">Carousel mượt, có điều hướng và hiệu ứng chuyển động tự nhiên.</p>
+            </div>
+            <div class="section__actions">
+              <button class="slider-btn slider-btn--sm" type="button" aria-label="Trước" data-featured-prev><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+              <button class="slider-btn slider-btn--sm" type="button" aria-label="Sau" data-featured-next><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+
+          <div class="featured" id="featuredCarousel">
+            <div class="featured__track" id="featuredTrack" aria-live="polite"></div>
+          </div>
+          <div class="slider-dots slider-dots--dark" id="featuredDots" aria-label="Chọn xe nổi bật" role="tablist"></div>
+        </div>
+      </section>
+
+      <section class="section section--split" id="service" aria-label="Dịch vụ">
+        <div class="container split">
+          <div class="split__content">
+            <div class="section__kicker">DỊCH VỤ</div>
+            <h2 class="section__title">Hậu mãi chuẩn showroom cao cấp</h2>
+            <p class="section__desc">Đặt lịch bảo dưỡng, chăm sóc xe, phụ tùng chính hãng và cứu hộ 24/7.</p>
+            <div class="features">
+              <div class="feature">
+                <i class="bi bi-tools" aria-hidden="true"></i>
+                <div>
+                  <div class="feature__title">Bảo dưỡng</div>
+                  <div class="feature__text">Quy trình tiêu chuẩn, kỹ thuật viên chuyên nghiệp.</div>
+                </div>
+              </div>
+              <div class="feature">
+                <i class="bi bi-droplet" aria-hidden="true"></i>
+                <div>
+                  <div class="feature__title">Chăm sóc xe</div>
+                  <div class="feature__text">Phủ ceramic, detailing, vệ sinh nội thất cao cấp.</div>
+                </div>
+              </div>
+              <div class="feature">
+                <i class="bi bi-headset" aria-hidden="true"></i>
+                <div>
+                  <div class="feature__title">Hỗ trợ 24/7</div>
+                  <div class="feature__text">Tư vấn nhanh, minh bạch và đúng nhu cầu.</div>
+                </div>
+              </div>
+            </div>
+            <a class="btn btn--primary" href="#contact">Đặt lịch ngay</a>
+          </div>
+          <div class="split__media" aria-hidden="true">
+            <img class="split__img" src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1600&q=80" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="bikes" aria-label="Xe máy">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">XE MÁY</div>
+              <h2 class="section__title">Góc xe máy</h2>
+              <p class="section__desc">Dữ liệu giả để hoàn thiện menu — có thể thay bằng danh mục thật.</p>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip">Sport</span>
+            <span class="chip">Scooter</span>
+            <span class="chip">Adventure</span>
+            <span class="chip">Touring</span>
+            <span class="chip">E-bike</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="support" aria-label="Hỗ trợ khách hàng 24/7">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">CHĂM SÓC KHÁCH HÀNG</div>
+              <h2 class="section__title">Hỗ trợ khách hàng 24/7</h2>
+              <p class="section__desc">Đội ngũ hỗ trợ chuyên nghiệp, phản hồi nhanh, đồng bộ tông đỏ–đen–trắng.</p>
+            </div>
+          </div>
+
+          <div class="supportGrid">
+            <article class="supportCard">
+              <div class="supportCard__icon" aria-hidden="true"><i class="bi bi-telephone"></i></div>
+              <div class="supportCard__title">Hotline</div>
+              <div class="supportCard__value"><a href="tel:+840904956291">+84 0904 956 291</a></div>
+              <div class="supportCard__meta">Tư vấn mua xe, báo giá, lịch giao xe</div>
+            </article>
+            <article class="supportCard">
+              <div class="supportCard__icon" aria-hidden="true"><i class="bi bi-wrench-adjustable-circle"></i></div>
+              <div class="supportCard__title">Hỗ trợ kỹ thuật</div>
+              <div class="supportCard__value"><a href="tel:+840901112233">+84 0901 112 233</a></div>
+              <div class="supportCard__meta">Hẹn dịch vụ, chẩn đoán, tư vấn phụ tùng</div>
+            </article>
+            <article class="supportCard">
+              <div class="supportCard__icon" aria-hidden="true"><i class="bi bi-life-preserver"></i></div>
+              <div class="supportCard__title">Cứu hộ khẩn cấp</div>
+              <div class="supportCard__value"><a href="tel:+840900778899">+84 0900 778 899</a></div>
+              <div class="supportCard__meta">Cứu hộ 24/7, hỗ trợ sự cố, kéo xe</div>
+            </article>
+            <article class="supportCard">
+              <div class="supportCard__icon" aria-hidden="true"><i class="bi bi-shield-check"></i></div>
+              <div class="supportCard__title">Bảo hành</div>
+              <div class="supportCard__value">3 năm / 100.000 km</div>
+              <div class="supportCard__meta">Chính sách minh bạch, chăm sóc định kỳ</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="testdrive" aria-label="Đặt lịch lái thử">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">LÁI THỬ</div>
+              <h2 class="section__title">Đặt lịch lái thử</h2>
+              <p class="section__desc">Chọn xe, ngày, giờ và showroom. Xác nhận bằng modal và lưu lịch vào trình duyệt.</p>
+            </div>
+          </div>
+
+          <div class="contact__card">
+            <form class="form" id="testDriveForm" novalidate>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Chọn xe</span>
+                  <select class="field__input" name="tdModel" required>
+                    <option value="" selected>Chọn mẫu xe</option>
+                    <option value="CITY">CITY</option>
+                    <option value="BR-V">BR-V</option>
+                    <option value="HR-V">HR-V</option>
+                    <option value="CIVIC">CIVIC</option>
+                    <option value="CR-V">CR-V</option>
+                    <option value="ACCORD">ACCORD</option>
+                    <option value="WR-V">WR-V</option>
+                    <option value="ODYSSEY">ODYSSEY</option>
+                  </select>
+                  <div class="field__error" data-error-for="tdModel" aria-live="polite"></div>
+                </label>
+                <label class="field">
+                  <span class="field__label">Chọn ngày</span>
+                  <input class="field__input" type="date" name="tdDate" required />
+                  <div class="field__error" data-error-for="tdDate" aria-live="polite"></div>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Chọn giờ</span>
+                  <select class="field__input" name="tdTime" required>
+                    <option value="" selected>Chọn giờ</option>
+                    <option value="08:00">08:00</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="13:00">13:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="15:00">15:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                  </select>
+                  <div class="field__error" data-error-for="tdTime" aria-live="polite"></div>
+                </label>
+                <label class="field">
+                  <span class="field__label">Chọn showroom</span>
+                  <select class="field__input" name="tdShowroom" required>
+                    <option value="" selected>Chọn showroom</option>
+                    <option value="Showroom Auto, Thanh Hoa">Showroom Auto, Thanh Hoa</option>
+                    <option value="Showroom Demo, Quận 1, TP.HCM">Showroom Demo, Quận 1, TP.HCM</option>
+                    <option value="Showroom Hà Nội, Cầu Giấy">Showroom Hà Nội, Cầu Giấy</option>
+                    <option value="Showroom Đà Nẵng, Hải Châu">Showroom Đà Nẵng, Hải Châu</option>
+                  </select>
+                  <div class="field__error" data-error-for="tdShowroom" aria-live="polite"></div>
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Ghi chú</span>
+                <textarea class="field__input field__input--area" name="tdNote" rows="3" placeholder="Ví dụ: ưu tiên cuối tuần, muốn trải nghiệm bản cao..."></textarea>
+              </label>
+
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">
+                  <i class="bi bi-calendar2-check" aria-hidden="true"></i>
+                  <span>Đặt lịch</span>
+                </button>
+                <div class="form__hint" id="testDriveHint" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="reviews" aria-label="Đánh giá khách hàng">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">REVIEW</div>
+              <h2 class="section__title">Đánh giá khách hàng</h2>
+              <p class="section__desc">Carousel tự động, hiển thị avatar, số sao và nội dung đánh giá.</p>
+            </div>
+            <div class="section__actions">
+              <button class="slider-btn slider-btn--sm" type="button" aria-label="Trước" data-review-prev><i class="bi bi-chevron-left" aria-hidden="true"></i></button>
+              <button class="slider-btn slider-btn--sm" type="button" aria-label="Sau" data-review-next><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+
+          <div class="review" id="reviewCarousel">
+            <div class="review__track" id="reviewTrack" aria-live="polite"></div>
+          </div>
+          <div class="slider-dots slider-dots--dark" id="reviewDots" aria-label="Chọn đánh giá" role="tablist"></div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="faq" aria-label="Câu hỏi thường gặp">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <div class="section__kicker">FAQ</div>
+              <h2 class="section__title">Câu hỏi thường gặp</h2>
+              <p class="section__desc">Accordion mở/đóng mượt, dễ đọc trên mobile.</p>
+            </div>
+          </div>
+
+          <div class="faq" id="faqRoot">
+            <div class="faqItem">
+              <button class="faqItem__btn" type="button" aria-expanded="false">
+                <span>Thủ tục trả góp?</span>
+                <i class="bi bi-chevron-down" aria-hidden="true"></i>
+              </button>
+              <div class="faqItem__panel" hidden>
+                <div class="faqItem__content">
+                  Chuẩn bị CCCD/CMND, hộ khẩu/KT3, chứng minh thu nhập. Tư vấn viên hỗ trợ hoàn thiện hồ sơ và duyệt nhanh.
+                </div>
+              </div>
+            </div>
+            <div class="faqItem">
+              <button class="faqItem__btn" type="button" aria-expanded="false">
+                <span>Bảo hành bao lâu?</span>
+                <i class="bi bi-chevron-down" aria-hidden="true"></i>
+              </button>
+              <div class="faqItem__panel" hidden>
+                <div class="faqItem__content">
+                  Bảo hành tiêu chuẩn 3 năm hoặc 100.000 km (tùy điều kiện đến trước). Có gói gia hạn theo từng dòng xe.
+                </div>
+              </div>
+            </div>
+            <div class="faqItem">
+              <button class="faqItem__btn" type="button" aria-expanded="false">
+                <span>Có hỗ trợ đăng ký xe?</span>
+                <i class="bi bi-chevron-down" aria-hidden="true"></i>
+              </button>
+              <div class="faqItem__panel" hidden>
+                <div class="faqItem__content">
+                  Có. Hỗ trợ thủ tục đăng ký, ra biển, bảo hiểm, và bàn giao xe đúng hẹn theo nhu cầu khách hàng.
+                </div>
+              </div>
+            </div>
+            <div class="faqItem">
+              <button class="faqItem__btn" type="button" aria-expanded="false">
+                <span>Có giao xe tận nơi?</span>
+                <i class="bi bi-chevron-down" aria-hidden="true"></i>
+              </button>
+              <div class="faqItem__panel" hidden>
+                <div class="faqItem__content">
+                  Có. Giao xe tận nơi tại khu vực hỗ trợ, kèm hướng dẫn sử dụng và kiểm tra tình trạng xe trước bàn giao.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight" id="contact" aria-label="Liên hệ">
+        <div class="container contact">
+          <div class="contact__card">
+            <div class="section__kicker">LIÊN HỆ</div>
+            <h2 class="section__title">Nhận báo giá & đặt lịch lái thử</h2>
+            <p class="section__desc">Điền thông tin, đội ngũ tư vấn sẽ phản hồi trong thời gian sớm nhất.</p>
+            <form class="form" id="contactForm" novalidate>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Họ và tên</span>
+                  <input class="field__input" name="name" autocomplete="name" required placeholder="Nguyễn Văn A" />
+                  <div class="field__error" data-error-for="name" aria-live="polite"></div>
+                </label>
+                <label class="field">
+                  <span class="field__label">Số điện thoại</span>
+                  <input class="field__input" name="phone" inputmode="tel" autocomplete="tel" required placeholder="09xx xxx xxx" />
+                  <div class="field__error" data-error-for="phone" aria-live="polite"></div>
+                </label>
+              </div>
+              <div class="form__row">
+                <label class="field">
+                  <span class="field__label">Email</span>
+                  <input class="field__input" type="email" name="email" autocomplete="email" placeholder="you@email.com" />
+                  <div class="field__error" data-error-for="email" aria-live="polite"></div>
+                </label>
+                <label class="field">
+                  <span class="field__label">Mẫu xe quan tâm</span>
+                  <select class="field__input" name="model" required>
+                    <option value="" selected>Chọn mẫu xe</option>
+                    <option value="CITY">CITY</option>
+                    <option value="BR-V">BR-V</option>
+                    <option value="HR-V">HR-V</option>
+                    <option value="CIVIC">CIVIC</option>
+                    <option value="CR-V">CR-V</option>
+                    <option value="ACCORD">ACCORD</option>
+                    <option value="WR-V">WR-V</option>
+                    <option value="ODYSSEY">ODYSSEY</option>
+                  </select>
+                  <div class="field__error" data-error-for="model" aria-live="polite"></div>
+                </label>
+              </div>
+              <label class="field">
+                <span class="field__label">Ghi chú</span>
+                <textarea class="field__input field__input--area" name="note" rows="3" placeholder="Ví dụ: muốn trả góp 70%, đặt lịch lái thử cuối tuần..."></textarea>
+                <div class="field__error" data-error-for="note" aria-live="polite"></div>
+              </label>
+              <div class="form__actions">
+                <button class="btn btn--primary" type="submit">
+                  <i class="bi bi-send" aria-hidden="true"></i>
+                  <span>Gửi yêu cầu</span>
+                </button>
+                <div class="form__hint" id="formHint" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact__aside">
+            <div class="asideCard">
+              <div class="asideCard__title">Hotline</div>
+              <div class="asideCard__value"><a href="tel:+840904956291">+84 0904956291</a></div>
+              <div class="asideCard__meta">Tư vấn mua xe & dịch vụ 24/7</div>
+            </div>
+            <div class="asideCard">
+              <div class="asideCard__title">Địa chỉ</div>
+              <div class="asideCard__value">Showroom Auto, Thanh Hoa</div>
+              <div class="asideCard__meta">Mở cửa: 08:00 – 20:00</div>
+            </div>
+            <div class="asideCard asideCard--media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80" alt="" loading="lazy" decoding="async" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" aria-label="Chân trang">
+      <div class="container footer__grid">
+        <div>
+          <a class="brand brand--footer" href="#home" aria-label="Về trang chủ">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <span class="brand__text">AutoShowroom</span>
+          </a>
+          <p class="footer__text">Thiết kế giao diện sang trọng, tông đỏ–trắng–đen, tối ưu trải nghiệm như website showroom cao cấp.</p>
+          <div class="social" aria-label="Mạng xã hội">
+            <a class="social__link" href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a class="social__link" href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a class="social__link" href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a class="social__link" href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer__title">Thông tin công ty</div>
+          <ul class="footer__list">
+            <li>AutoShowroom Demo Co., Ltd.</li>
+            <li>MST: 0000000000</li>
+            <li>Email: contact@autoshowroom.vn</li>
+            <li>Hỗ trợ: 08:00 – 20:00</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__title">Đăng ký nhận tin</div>
+          <form class="newsletter" id="newsletterForm">
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" type="email" name="newsletterEmail" autocomplete="email" placeholder="you@email.com" required />
+            </label>
+            <button class="btn btn--primary btn--block" type="submit">
+              <i class="bi bi-bell" aria-hidden="true"></i>
+              <span>Đăng ký</span>
+            </button>
+            <div class="form__hint" id="newsletterHint" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="container footer__bottom">
+        <div>© <span id="year"></span> AutoShowroom. All rights reserved.</div>
+        <div class="footer__mini">
+          <a href="#offers">Khuyến mãi</a>
+          <span aria-hidden="true">·</span>
+          <a href="#service">Dịch vụ</a>
+          <span aria-hidden="true">·</span>
+          <a href="#contact">Liên hệ</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="toTop" id="toTop" type="button" aria-label="Lên đầu trang">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <div class="socialFloat" aria-label="Kết nối mạng xã hội">
+      <a class="socialFloat__btn" href="#" aria-label="Facebook">
+        <i class="bi bi-facebook" aria-hidden="true"></i>
+      </a>
+      <a class="socialFloat__btn" href="#" aria-label="Zalo">
+        <i class="bi bi-chat-dots" aria-hidden="true"></i>
+      </a>
+      <a class="socialFloat__btn" href="#" aria-label="TikTok">
+        <i class="bi bi-tiktok" aria-hidden="true"></i>
+      </a>
+      <a class="socialFloat__btn" href="#" aria-label="YouTube">
+        <i class="bi bi-youtube" aria-hidden="true"></i>
+      </a>
+      <a class="socialFloat__btn socialFloat__btn--hotline" href="tel:+840904956291" aria-label="Hotline">
+        <i class="bi bi-telephone-fill" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <div class="chat" id="chatWidget" aria-hidden="true">
+      <button class="chatFab" type="button" id="chatFab" aria-label="Mở chat hỗ trợ" aria-expanded="false" aria-controls="chatPanel">
+        <span class="chatFab__ping" aria-hidden="true"></span>
+        <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
+      </button>
+
+      <div class="chatPanel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Chat hỗ trợ">
+        <div class="chatPanel__head">
+          <div class="chatAgent">
+            <div class="chatAgent__avatar" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80" alt="" loading="lazy" decoding="async" />
+            </div>
+            <div>
+              <div class="chatAgent__name">Hỗ trợ showroom</div>
+              <div class="chatAgent__meta">Online · 24/7</div>
+            </div>
+          </div>
+          <button class="icon-btn" type="button" id="chatClose" aria-label="Đóng chat">
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="chatPanel__body" id="chatBody" aria-live="polite" aria-label="Nội dung chat"></div>
+
+        <form class="chatPanel__foot" id="chatForm" autocomplete="off">
+          <input class="chatInput" name="chatMessage" id="chatInput" placeholder="Nhập tin nhắn... (ví dụ: giá xe, trả góp, bảo hành, lái thử)" />
+          <button class="chatSend" type="submit" aria-label="Gửi">
+            <i class="bi bi-send-fill" aria-hidden="true"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="compareBar" id="compareBar" aria-hidden="true">
+      <div class="container compareBar__inner">
+        <div class="compareBar__left">
+          <div class="compareBar__title">Đang chọn để so sánh</div>
+          <div class="compareBar__chips" id="compareChips"></div>
+        </div>
+        <div class="compareBar__right">
+          <button class="btn btn--soft" type="button" id="clearCompare">Xóa</button>
+          <button class="btn btn--primary" type="button" id="compareNow">So sánh ngay</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="compareModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-label="So sánh xe">
+        <div class="modal__head">
+          <div class="modal__title">So sánh</div>
+          <button class="icon-btn" type="button" aria-label="Đóng" data-close-modal>
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="modal__body">
+          <div class="compareTable" id="compareTable"></div>
+        </div>
+        <div class="modal__foot">
+          <button class="btn btn--soft" type="button" data-close-modal>Đóng</button>
+          <a class="btn btn--primary" href="#contact" data-close-modal>Nhận tư vấn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="successModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Thông báo">
+        <div class="modal__head">
+          <div class="modal__title">Thành công</div>
+          <button class="icon-btn" type="button" aria-label="Đóng" data-close-modal>
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="modal__body">
+          <div class="success" id="successContent"></div>
+        </div>
+        <div class="modal__foot">
+          <button class="btn btn--primary" type="button" data-close-modal>Đóng</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="testDriveModal" aria-hidden="true">
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-label="Xác nhận đặt lịch lái thử">
+        <div class="modal__head">
+          <div class="modal__title">Xác nhận đặt lịch</div>
+          <button class="icon-btn" type="button" aria-label="Đóng" data-close-modal>
+            <i class="bi bi-x-lg" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="modal__body">
+          <div class="success" id="testDriveConfirm"></div>
+        </div>
+        <div class="modal__foot">
+          <button class="btn btn--soft" type="button" data-close-modal>Hủy</button>
+          <button class="btn btn--primary" type="button" id="confirmTestDrive">Xác nhận</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
